@@ -1,0 +1,10 @@
+# model weights (too large for GitHub)
+*.hdf5
+
+# MRI dataset (patient image folders)
+TCGA_*/
+
+# system and cache files
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
